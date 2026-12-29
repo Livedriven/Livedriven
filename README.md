@@ -82,7 +82,6 @@ const richard = {
       <h3>✅ <a href="https://github.com/Livedriven/todoList_platform_backend">TodoList Platform — Backend</a></h3>
       <p>API de plataforma de tarefas em arquitetura <strong>MSC</strong>, com autenticação JWT, revogação de token, controle de acesso entre usuários, MySQL, stored procedures, documentação Swagger em <code>/docs</code> e execução com Docker Compose.</p>
       <p><strong>Node.js · Express · MySQL · JWT · Docker · Swagger</strong></p>
-      <p><a href="https://github.com/Livedriven/todoList_platform_backend">Ver repositorio do projeto →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🐾 <a href="https://github.com/Livedriven/panther-facts">Panther Facts</a></h3>
@@ -96,7 +95,6 @@ const richard = {
       <h3>☕ <a href="https://github.com/Livedriven/sistema-web-livraria-cafe">Capítulo &amp; Café</a></h3>
       <p>E-commerce fictício de livraria e cafeteria desenvolvido como projeto final no SENAI CTTI, com autenticação, catálogo, carrinho e checkout simulado.</p>
       <p><strong>HTML · CSS · JavaScript · ES Modules · Vite</strong></p>
-      <p><a href="https://sistema-web-livraria-cafe.vercel.app/">Ver projeto online →</a></p>
     </td>
   </tr>
 </table>
@@ -126,8 +124,8 @@ Grau Técnico · 2024–2026
 ## 📊 GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Livedriven&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1026&title_color=5EEAD4&icon_color=A78BFA&text_color=E5E7EB" alt="Estatísticas do GitHub de Richard Henrique" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Livedriven&layout=compact&langs_count=6&hide_border=true&bg_color=0B1026&title_color=5EEAD4&text_color=E5E7EB" alt="Linguagens mais usadas por Richard Henrique" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Livedriven&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1026&title_color=5EEAD4&icon_color=A78BFA&text_color=E5E7EB" alt="Estatísticas do GitHub de Richard Henrique" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Livedriven&layout=compact&langs_count=6&hide_border=true&bg_color=0B1026&title_color=5EEAD4&text_color=E5E7EB" alt="Linguagens mais usadas por Richard Henrique" />
 </div>
 
 <div align="center">
